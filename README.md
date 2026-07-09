@@ -26,9 +26,7 @@ Password-Generator/
 │── Screenshot.png
 ```
 
-## 📷 Screenshot
 
-Add `Screenshot.png` to this repository.
 
 ## 🚀 How to Run
 
